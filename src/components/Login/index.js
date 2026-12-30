@@ -148,17 +148,6 @@ const Login = props => {
             Login
           </button>
         </form>
-        <div className="demo-credentials">
-          <p className="demo-credentials-title">Demo Credentials</p>
-          <p className="demo-credentials-item">
-            <span className="demo-credentials-label">Username:</span>{' '}
-            <code className="demo-credentials-value">rahul</code>
-          </p>
-          <p className="demo-credentials-item">
-            <span className="demo-credentials-label">Password:</span>{' '}
-            <code className="demo-credentials-value">rahul@2021</code>
-          </p>
-        </div>
       </div>
     </div>
   )
