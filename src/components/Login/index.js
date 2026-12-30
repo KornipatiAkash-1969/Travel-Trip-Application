@@ -9,8 +9,8 @@ import {FaRegEye, FaRegEyeSlash} from 'react-icons/fa'
 import './index.css'
 
 const Login = props => {
-  const [username, setUsername] = useState('')
-  const [password, setPassword] = useState('')
+  const [username, setUsername] = useState('rahul')
+  const [password, setPassword] = useState('rahul@2021')
   const [passwordVisible, setPasswordVisible] = useState(false)
   const [isSubmitted, setIsSubmitted] = useState(false)
   const [errorDetails, setErrorDetails] = useState({
